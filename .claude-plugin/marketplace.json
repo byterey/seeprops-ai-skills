@@ -1,0 +1,21 @@
+{
+  "name": "seeprops-ai-skills",
+  "owner": {
+    "name": "byterey"
+  },
+  "description": "Android development skills for Claude Code — architecture, security, testing, verification, and ops delegation.",
+  "version": "1.0.0",
+  "plugins": [
+    {
+      "name": "seeprops-ai-skills",
+      "source": ".",
+      "description": "Android development skills covering MVVM/MVI architecture, backend patterns, bug hunting (ISTQB), security review, system design, verification loop, and Haiku ops delegation.",
+      "version": "1.0.0",
+      "author": {
+        "name": "byterey"
+      },
+      "repository": "https://github.com/byterey/seeprops-ai-skills",
+      "keywords": ["android", "kotlin", "gradle", "security", "testing", "architecture"]
+    }
+  ]
+}

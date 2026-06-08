@@ -1,0 +1,10 @@
+{
+  "name": "seeprops-ai-skills",
+  "description": "Centralized AI skills for Seeprops",
+  "version": "1.0.0",
+  "author": {
+    "name": "byterey"
+  },
+  "repository": "https://github.com/byterey/seeprops-ai-skills",
+  "homepage": "https://github.com/byterey/seeprops-ai-skills"
+}
